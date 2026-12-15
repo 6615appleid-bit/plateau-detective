@@ -622,9 +622,10 @@ def render_privacy() -> str:
 
     - workout data is fetched per request and analysed in memory;
       the app writes no workout data to disk or a database;
-    - OAuth tokens live only in the server-side in-memory session,
-      keyed by a random HttpOnly cookie, and vanish on disconnect
-      or server restart;
+    - OAuth tokens live only in an encrypted HttpOnly cookie in the
+      user's own browser (Fernet, key derived from the client
+      secret); the server stores nothing and cannot be read by the
+      browser; cleared on disconnect;
     - the current version only reads workouts. The registered app
       also holds routine/exercise/profile scopes, which this version
       does not call;
@@ -646,12 +647,15 @@ def render_privacy() -> str:
 
     <h2>What we store</h2>
     <p>Your workout data is not written to a database or disk by this
-    app, and it is not kept after the page is generated. Your Hevy
-    access and refresh tokens are held only in the server's memory for
-    your browser session (a random, HttpOnly cookie identifies the
-    session; the tokens themselves never reach your browser). Tokens
-    are discarded when you click Disconnect, when the server restarts,
-    or when they expire.</p>
+    app, and it is not kept after the page is generated. Nothing about
+    your session is stored on the server either: your Hevy access and
+    refresh tokens are kept only in an encrypted cookie in your own
+    browser (HttpOnly, so page scripts cannot read it; encrypted with
+    a key derived from the app's client secret, so the cookie value
+    itself is unreadable ciphertext). The server decrypts it per
+    request to call Hevy on your behalf. Clicking Disconnect clears
+    the cookie; tokens also stop working when they expire or when you
+    revoke access in Hevy.</p>
 
     <h2>What we never do</h2>
     <p>Your data is not sold, not shared with third parties, and not

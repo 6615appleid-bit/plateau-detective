@@ -38,7 +38,9 @@ test account before public submission if preferred.*
 
 ## Quick start (demo mode, no account needed)
 
-Python 3.11+, standard library only — nothing to install.
+Python 3.11+. The demo needs nothing installed; Hevy login uses
+`cryptography` for the encrypted session cookie
+(`pip install -r requirements.txt`).
 
 ```bash
 python3 src/app.py          # http://localhost:3000
@@ -83,7 +85,9 @@ the checklist (docs/SUBMISSION_CHECKLIST.md).
 
 | Path | Purpose |
 |---|---|
-| `src/app.py` | Web app (stdlib HTTP server): `/`, `/privacy`, `/auth/login`, `/auth/callback`, `/auth/logout`, `/healthz` |
+| `src/app.py` | Web app core (`handle()`) + local stdlib HTTP entry: `/`, `/privacy`, `/auth/login`, `/auth/callback`, `/auth/logout`, `/healthz` |
+| `api/index.py` + `vercel.json` | Vercel serverless entry (WSGI wrapper; all paths rewritten to it) |
+| `requirements.txt` | `cryptography` (encrypted session cookie) |
 | `src/adapter.py` | Data layer: `MockAdapter` + `HevyOAuthAdapter` (OAuth, token refresh, workout mapping) |
 | `src/analysis.py` | Analysis engine: e1RM, volume, plateau verdicts, causes, recommendations |
 | `src/build_demo.py` | Page rendering (SVG evidence charts) + static demo builder |
@@ -93,7 +97,6 @@ the checklist (docs/SUBMISSION_CHECKLIST.md).
 | `src/make_video.py` | Assembles the 30s captioned demo video from rendered scenes |
 | `DESIGN.md` | Design system (Google DESIGN.md format): tokens + rationale |
 | `assets/` | Screenshots + silent demo-video draft (demo data only) |
-| `render.yaml` | Render Blueprint (free web service; secret via dashboard env var) |
 | `data/mock_workouts.json` | Simulated 8-week training log |
 | `docs/` | Rules/dates, plan, deploy, integration review, submission draft/checklist, demo script |
 
@@ -112,11 +115,12 @@ the checklist (docs/SUBMISSION_CHECKLIST.md).
 
 Workout data is fetched per request and analysed in memory; the app
 writes no workout data to disk or a database and keeps none after the
-page is generated. OAuth tokens live only in the server-side
-in-memory session and are discarded on disconnect, expiry, or server
-restart. Data is not sold, not shared, and not used to train AI
-models. The hosting platform may keep its own access logs under its
-own policy. See the app's `/privacy` page for the full text, and
+page is generated. Nothing is stored server-side: OAuth tokens live
+only in an encrypted HttpOnly cookie in the user's own browser
+(Fernet, key derived from the client secret), cleared on disconnect.
+Data is not sold, not shared, and not used to train AI models. The
+hosting platform may keep its own access logs under its own policy.
+See the app's `/privacy` page for the full text, and
 `docs/DEPLOY.md` for the deployment/secret-handling plan.
 
 ## Competition status

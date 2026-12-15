@@ -1,92 +1,71 @@
-# Deployment plan — Render (prepared 2026-12-13, not yet deployed)
+# Deployment plan — Vercel (updated 2026-12-15)
 
-Nothing has been deployed and no hosting account has been created.
-This document is the ready-to-execute package; deployment itself
-needs Mill's own account (see the last section).
+Render was the original choice, but on 2026-12-15 Render forced a
+credit-card identity check ($1 temporary authorization) before any
+service could be created, and Mill declined to add a card. The app
+was therefore moved to **Vercel** (Hobby plan, no card), which also
+fits the stateless design below.
 
-## Platform choice
+Nothing has been deployed yet; deployment needs Mill's own Vercel
+account (Google sign-in) and his pasting the client secret into the
+Vercel dashboard.
 
-The app is zero-dependency Python (standard library only), one
-process, in-memory sessions, no database, no disk writes. It needs
-exactly three things from a host: a public HTTPS URL, environment
-variables for secrets, and a `PORT` to listen on.
+## Architecture on Vercel
 
-| Platform | Free option (checked 2026-12-13) | Fit |
-|---|---|---|
-| **Render** | Free web service, no card to start, HTTPS on `*.onrender.com`, Blueprint config in-repo (`render.yaml`), secret env vars with `sync: false` | **Chosen.** Native Python runtime, no Docker needed, config is versioned with the code |
-| Railway | Free plan with small monthly usage credit, no card; services sleep when idle | Workable, but credit-based metering makes cost less predictable for a judging window |
-| Fly.io | Small monthly credit only after adding a card; container/CLI workflow | Overkill: needs a Dockerfile and a payment card for a stdlib app |
+- `api/index.py` — WSGI entry point for Vercel's Python runtime,
+  delegating to the host-agnostic `handle()` core in `src/app.py`.
+- `vercel.json` — rewrites every path to `api/index.py` (the app
+  keeps its own routes) and includes `src/**` + `data/**` in the
+  function bundle (demo dataset).
+- `requirements.txt` — `cryptography`, the only dependency.
+- Local development is unchanged: `python3 src/app.py`.
 
-Known Render free-tier trade-off: the service spins down after
-~15 minutes without traffic, so the first judge visit may take
-~30–60 seconds to wake. Sessions live in server memory, so a
-spin-down/restart disconnects connected users (they just reconnect;
-no data is lost because nothing is stored). Mitigation before
-submission: either accept the cold start (demo page still loads,
-just slowly) or upgrade to the cheapest always-on instance for the
-judging window (January 2027). Decide with Mill; do not pay without
-his confirmation.
+Serverless functions are stateless, so there is **no server-side
+session store**. The session (OAuth state, access/refresh tokens,
+username) is JSON-encrypted with Fernet using a key derived via
+SHA-256 from `HEVY_CLIENT_SECRET`, and carried in an HttpOnly,
+SameSite=Lax cookie (`Secure` when `COOKIE_SECURE=1`). Only the
+server can decrypt it; the browser holds ciphertext only. Rotating
+the client secret invalidates all existing session cookies (users
+simply reconnect). Without `HEVY_CLIENT_SECRET` the demo still
+runs and `/auth/login` explains login is not configured.
 
-## Files prepared
+Trade-offs: cold starts on first hit after idle (Python function,
+typically ~1s), and the Hobby plan is for personal/non-commercial
+use — fine for a competition entry; revisit if it ever charges.
 
-- `render.yaml` — Blueprint: free web service, Singapore region,
-  build = byte-compile check (no dependencies to install),
-  start = `python3 src/app.py`, health check `/healthz`.
-- `.python-version` — pins Python 3.12.
-- Env vars declared in `render.yaml`: `HEVY_CLIENT_ID` (public,
-  inlined), `HEVY_CLIENT_SECRET` (`sync: false` — value entered
-  only in the Render dashboard), `HEVY_REDIRECT_URI` (`sync: false`),
-  `COOKIE_SECURE=1` (session cookie HTTPS-only in production).
+## Environment variables (Vercel dashboard → Settings → Env Vars)
+
+| Name | Value |
+|---|---|
+| `HEVY_CLIENT_SECRET` | Mill pastes from his password manager; never in git/chat |
+| `HEVY_REDIRECT_URI` | `https://<project>.vercel.app/auth/callback` (exact) |
+| `COOKIE_SECURE` | `1` |
+| `HEVY_CLIENT_ID` | optional; defaults to the registered app ID in code |
+
+The same redirect URI must be added to the Hevy OAuth app's
+Redirect URIs in the Hevy Developer Portal (max 5; currently 2).
+
+## Deploy steps
+
+1. Push to GitHub (`6615appleid-bit/plateau-detective`, done
+   2026-12-15).
+2. Vercel dashboard → Add New Project → import that repo
+   (framework preset: Other; no build command needed).
+3. Add the env vars above before/with the first deploy; redeploy
+   after changing them.
+4. Add `https://<project>.vercel.app/auth/callback` to the Hevy
+   Developer Portal redirect URIs.
+5. Smoke test: `/` (demo + banner), `/privacy`, `/healthz`;
+   Connect Hevy → approve → land back connected; Disconnect;
+   reconnect.
+6. Record the final public URL into `docs/SUBMISSION.md` and
+   `docs/SUBMISSION_CHECKLIST.md`.
 
 ## Secret handling (non-negotiable)
 
-- The client secret is typed once into Render's dashboard
-  environment-variable field (or pasted from Mill's password
-  manager). It never goes into git, `render.yaml`, chat, logs, or
-  the submission form.
-- `HEVY_REDIRECT_URI` must be set to the exact production callback,
-  e.g. `https://plateau-detective.onrender.com/auth/callback`, and
-  the same URI must be added to the Hevy OAuth app's Redirect URIs
-  in the Hevy Developer Portal (max 5; currently 2 are registered:
-  localhost + the Muse connector callback, so there is room).
-- If the secret ever leaks, rotate it in the Hevy Developer Portal
-  and update the Render env var; old secret stops working.
-
-## Deploy steps (once Mill approves + provides the account)
-
-1. Push this project to a GitHub repository (public repo also
-   serves as supporting material; confirm repo name/visibility
-   with Mill first).
-2. Render dashboard → New → Blueprint → connect the repo.
-   Render reads `render.yaml` and creates the free web service.
-3. When prompted for `sync: false` values, enter
-   `HEVY_CLIENT_SECRET` (from password manager) and
-   `HEVY_REDIRECT_URI=https://<service>.onrender.com/auth/callback`.
-4. Add that same redirect URI in the Hevy Developer Portal
-   (app `Plateau-Detective-for-Hevy` → Redirect URIs → save).
-5. Smoke test: open `/` (demo analysis + Demo data banner),
-   `/privacy`, `/healthz`; click Connect Hevy, approve, land back
-   on the analysis (empty-state page for a fresh account),
-   Disconnect, reconnect.
-6. Record the final public URL into `docs/SUBMISSION.md` and
-   `docs/SUBMISSION_CHECKLIST.md`, re-record the demo-video
-   connect step at the public URL.
-
-## Local verification (2026-12-13, B interface)
-
-`render.yaml` parses as valid YAML; build command byte-compiles the
-four runtime modules; the app reads `PORT` (Render injects it),
-`COOKIE_SECURE=1` enables the Secure session cookie, and
-`/healthz` is the health check. Local smoke test of the exact
-start command (`python3 src/app.py`) passed all routes — see
-CHECK.md v8. No code change was needed for the B redesign: it is
-rendering-only (`src/build_demo.py`), same routes and env vars.
-
-## What only Mill can do here
-
-- Create/own the Render account (his identity, his login) and
-  connect it to GitHub.
-- Paste the client secret into Render's env-var field (privacy:
-  only he holds it).
-- Approve any paid upgrade if we want no cold starts during
-  judging; free tier needs no card and no payment decision.
+- The client secret is typed once into Vercel's env-var field. It
+  never goes into git, `vercel.json`, chat, logs, or the submission
+  form. It also keys the session-cookie encryption, so leaking it
+  would expose session cookies — rotate in the Hevy portal and
+  update Vercel if that ever happens.

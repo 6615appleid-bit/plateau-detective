@@ -27,7 +27,7 @@ def main() -> None:
 
     privacy = " ".join(render_privacy().split())
     for phrase in ["only reads workouts", "not written to a database",
-                   "never reach your browser", "not sold",
+                   "encrypted cookie", "not sold",
                    "not used to train AI models", "access logs",
                    "revoke"]:
         assert phrase in privacy, phrase
