@@ -1,0 +1,1907 @@
+{
+  "source": "mock",
+  "athlete": "Demo Athlete (fictional)",
+  "generated_note": "Simulated Hevy-style data for prototype demonstration only. No real account data.",
+  "workouts": [
+    {
+      "date": "2026-10-19",
+      "title": "Push",
+      "exercises": [
+        {
+          "name": "Barbell Bench Press",
+          "sets": [
+            {
+              "weight_kg": 70.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 62.5,
+              "reps": 8,
+              "rpe": 8.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-20",
+      "title": "Pull",
+      "exercises": [
+        {
+          "name": "Deadlift",
+          "sets": [
+            {
+              "weight_kg": 160.0,
+              "reps": 3,
+              "rpe": 9.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-20",
+      "title": "Push",
+      "exercises": [
+        {
+          "name": "Incline Dumbbell Press",
+          "sets": [
+            {
+              "weight_kg": 26.0,
+              "reps": 9,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 26.0,
+              "reps": 8,
+              "rpe": 8.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 24.0,
+              "reps": 10,
+              "rpe": 8.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "title": "Legs",
+      "exercises": [
+        {
+          "name": "Barbell Squat",
+          "sets": [
+            {
+              "weight_kg": 100.0,
+              "reps": 5,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 100.0,
+              "reps": 5,
+              "rpe": 8.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 90.0,
+              "reps": 6,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 90.0,
+              "reps": 6,
+              "rpe": 8.5,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "title": "Push",
+      "exercises": [
+        {
+          "name": "Overhead Press",
+          "sets": [
+            {
+              "weight_kg": 42.5,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 37.5,
+              "reps": 7,
+              "rpe": 8.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 37.5,
+              "reps": 6,
+              "rpe": 8.5,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-23",
+      "title": "Pull",
+      "exercises": [
+        {
+          "name": "Deadlift",
+          "sets": [
+            {
+              "weight_kg": 160.0,
+              "reps": 3,
+              "rpe": 9.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-24",
+      "title": "Push",
+      "exercises": [
+        {
+          "name": "Incline Dumbbell Press",
+          "sets": [
+            {
+              "weight_kg": 26.0,
+              "reps": 9,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 26.0,
+              "reps": 8,
+              "rpe": 8.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 24.0,
+              "reps": 10,
+              "rpe": 8.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-26",
+      "title": "Push",
+      "exercises": [
+        {
+          "name": "Barbell Bench Press",
+          "sets": [
+            {
+              "weight_kg": 70.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 62.5,
+              "reps": 8,
+              "rpe": 8.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-27",
+      "title": "Pull",
+      "exercises": [
+        {
+          "name": "Deadlift",
+          "sets": [
+            {
+              "weight_kg": 160.0,
+              "reps": 3,
+              "rpe": 9.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-27",
+      "title": "Push",
+      "exercises": [
+        {
+          "name": "Incline Dumbbell Press",
+          "sets": [
+            {
+              "weight_kg": 27.0,
+              "reps": 9,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 27.0,
+              "reps": 8,
+              "rpe": 8.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 25.0,
+              "reps": 10,
+              "rpe": 8.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-28",
+      "title": "Legs",
+      "exercises": [
+        {
+          "name": "Barbell Squat",
+          "sets": [
+            {
+              "weight_kg": 102.5,
+              "reps": 5,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 102.5,
+              "reps": 5,
+              "rpe": 8.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 92.5,
+              "reps": 6,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 92.5,
+              "reps": 6,
+              "rpe": 8.5,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-30",
+      "title": "Pull",
+      "exercises": [
+        {
+          "name": "Deadlift",
+          "sets": [
+            {
+              "weight_kg": 160.0,
+              "reps": 3,
+              "rpe": 9.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-10-31",
+      "title": "Push",
+      "exercises": [
+        {
+          "name": "Incline Dumbbell Press",
+          "sets": [
+            {
+              "weight_kg": 27.0,
+              "reps": 9,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 27.0,
+              "reps": 8,
+              "rpe": 8.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 25.0,
+              "reps": 10,
+              "rpe": 8.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-01",
+      "title": "Push",
+      "exercises": [
+        {
+          "name": "Overhead Press",
+          "sets": [
+            {
+              "weight_kg": 42.5,
+              "reps": 4,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 37.5,
+              "reps": 7,
+              "rpe": 8.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 37.5,
+              "reps": 6,
+              "rpe": 8.5,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-02",
+      "title": "Push",
+      "exercises": [
+        {
+          "name": "Barbell Bench Press",
+          "sets": [
+            {
+              "weight_kg": 70.0,
+              "reps": 4,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 62.5,
+              "reps": 8,
+              "rpe": 8.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "title": "Pull",
+      "exercises": [
+        {
+          "name": "Deadlift",
+          "sets": [
+            {
+              "weight_kg": 160.0,
+              "reps": 3,
+              "rpe": 9.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "title": "Push",
+      "exercises": [
+        {
+          "name": "Incline Dumbbell Press",
+          "sets": [
+            {
+              "weight_kg": 28.0,
+              "reps": 9,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 28.0,
+              "reps": 8,
+              "rpe": 8.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 26.0,
+              "reps": 10,
+              "rpe": 8.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-04",
+      "title": "Legs",
+      "exercises": [
+        {
+          "name": "Barbell Squat",
+          "sets": [
+            {
+              "weight_kg": 105.0,
+              "reps": 5,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 105.0,
+              "reps": 5,
+              "rpe": 8.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 95.0,
+              "reps": 6,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 95.0,
+              "reps": 6,
+              "rpe": 8.5,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "title": "Pull",
+      "exercises": [
+        {
+          "name": "Deadlift",
+          "sets": [
+            {
+              "weight_kg": 160.0,
+              "reps": 3,
+              "rpe": 9.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-07",
+      "title": "Push",
+      "exercises": [
+        {
+          "name": "Incline Dumbbell Press",
+          "sets": [
+            {
+              "weight_kg": 28.0,
+              "reps": 9,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 28.0,
+              "reps": 8,
+              "rpe": 8.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 26.0,
+              "reps": 10,
+              "rpe": 8.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-09",
+      "title": "Push",
+      "exercises": [
+        {
+          "name": "Barbell Bench Press",
+          "sets": [
+            {
+              "weight_kg": 70.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 62.5,
+              "reps": 8,
+              "rpe": 8.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "title": "Pull",
+      "exercises": [
+        {
+          "name": "Deadlift",
+          "sets": [
+            {
+              "weight_kg": 160.0,
+              "reps": 2,
+              "rpe": 9.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "title": "Push",
+      "exercises": [
+        {
+          "name": "Incline Dumbbell Press",
+          "sets": [
+            {
+              "weight_kg": 29.0,
+              "reps": 9,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 29.0,
+              "reps": 8,
+              "rpe": 8.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 27.0,
+              "reps": 10,
+              "rpe": 8.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-11",
+      "title": "Legs",
+      "exercises": [
+        {
+          "name": "Barbell Squat",
+          "sets": [
+            {
+              "weight_kg": 107.5,
+              "reps": 5,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 107.5,
+              "reps": 5,
+              "rpe": 8.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 97.5,
+              "reps": 6,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 97.5,
+              "reps": 6,
+              "rpe": 8.5,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "title": "Push",
+      "exercises": [
+        {
+          "name": "Overhead Press",
+          "sets": [
+            {
+              "weight_kg": 42.5,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 37.5,
+              "reps": 7,
+              "rpe": 8.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 37.5,
+              "reps": 6,
+              "rpe": 8.5,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "title": "Pull",
+      "exercises": [
+        {
+          "name": "Deadlift",
+          "sets": [
+            {
+              "weight_kg": 160.0,
+              "reps": 2,
+              "rpe": 9.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-14",
+      "title": "Push",
+      "exercises": [
+        {
+          "name": "Incline Dumbbell Press",
+          "sets": [
+            {
+              "weight_kg": 29.0,
+              "reps": 9,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 29.0,
+              "reps": 8,
+              "rpe": 8.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 27.0,
+              "reps": 10,
+              "rpe": 8.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "title": "Push",
+      "exercises": [
+        {
+          "name": "Barbell Bench Press",
+          "sets": [
+            {
+              "weight_kg": 70.0,
+              "reps": 4,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 62.5,
+              "reps": 8,
+              "rpe": 8.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "title": "Pull",
+      "exercises": [
+        {
+          "name": "Deadlift",
+          "sets": [
+            {
+              "weight_kg": 160.0,
+              "reps": 3,
+              "rpe": 9.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "title": "Push",
+      "exercises": [
+        {
+          "name": "Incline Dumbbell Press",
+          "sets": [
+            {
+              "weight_kg": 30.0,
+              "reps": 9,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 30.0,
+              "reps": 8,
+              "rpe": 8.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 28.0,
+              "reps": 10,
+              "rpe": 8.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-18",
+      "title": "Legs",
+      "exercises": [
+        {
+          "name": "Barbell Squat",
+          "sets": [
+            {
+              "weight_kg": 110.0,
+              "reps": 5,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 110.0,
+              "reps": 5,
+              "rpe": 8.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 100.0,
+              "reps": 6,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 100.0,
+              "reps": 6,
+              "rpe": 8.5,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "title": "Pull",
+      "exercises": [
+        {
+          "name": "Deadlift",
+          "sets": [
+            {
+              "weight_kg": 160.0,
+              "reps": 3,
+              "rpe": 9.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-21",
+      "title": "Push",
+      "exercises": [
+        {
+          "name": "Incline Dumbbell Press",
+          "sets": [
+            {
+              "weight_kg": 30.0,
+              "reps": 9,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 30.0,
+              "reps": 8,
+              "rpe": 8.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 28.0,
+              "reps": 10,
+              "rpe": 8.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "title": "Push",
+      "exercises": [
+        {
+          "name": "Barbell Bench Press",
+          "sets": [
+            {
+              "weight_kg": 70.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 62.5,
+              "reps": 8,
+              "rpe": 8.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "title": "Push",
+      "exercises": [
+        {
+          "name": "Overhead Press",
+          "sets": [
+            {
+              "weight_kg": 42.5,
+              "reps": 4,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 37.5,
+              "reps": 7,
+              "rpe": 8.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 37.5,
+              "reps": 6,
+              "rpe": 8.5,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "title": "Pull",
+      "exercises": [
+        {
+          "name": "Deadlift",
+          "sets": [
+            {
+              "weight_kg": 160.0,
+              "reps": 2,
+              "rpe": 9.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "title": "Push",
+      "exercises": [
+        {
+          "name": "Incline Dumbbell Press",
+          "sets": [
+            {
+              "weight_kg": 31.0,
+              "reps": 9,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 31.0,
+              "reps": 8,
+              "rpe": 8.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 29.0,
+              "reps": 10,
+              "rpe": 8.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Legs",
+      "exercises": [
+        {
+          "name": "Barbell Squat",
+          "sets": [
+            {
+              "weight_kg": 112.5,
+              "reps": 5,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 112.5,
+              "reps": 5,
+              "rpe": 8.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 102.5,
+              "reps": 6,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 102.5,
+              "reps": 6,
+              "rpe": 8.5,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "title": "Pull",
+      "exercises": [
+        {
+          "name": "Deadlift",
+          "sets": [
+            {
+              "weight_kg": 160.0,
+              "reps": 2,
+              "rpe": 9.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Push",
+      "exercises": [
+        {
+          "name": "Incline Dumbbell Press",
+          "sets": [
+            {
+              "weight_kg": 31.0,
+              "reps": 9,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 31.0,
+              "reps": 8,
+              "rpe": 8.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 29.0,
+              "reps": 10,
+              "rpe": 8.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Push",
+      "exercises": [
+        {
+          "name": "Barbell Bench Press",
+          "sets": [
+            {
+              "weight_kg": 70.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 62.5,
+              "reps": 8,
+              "rpe": 8.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Pull",
+      "exercises": [
+        {
+          "name": "Deadlift",
+          "sets": [
+            {
+              "weight_kg": 160.0,
+              "reps": 2,
+              "rpe": 9.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Push",
+      "exercises": [
+        {
+          "name": "Incline Dumbbell Press",
+          "sets": [
+            {
+              "weight_kg": 32.0,
+              "reps": 9,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 32.0,
+              "reps": 8,
+              "rpe": 8.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 30.0,
+              "reps": 10,
+              "rpe": 8.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Legs",
+      "exercises": [
+        {
+          "name": "Barbell Squat",
+          "sets": [
+            {
+              "weight_kg": 115.0,
+              "reps": 5,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 115.0,
+              "reps": 5,
+              "rpe": 8.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 105.0,
+              "reps": 6,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 105.0,
+              "reps": 6,
+              "rpe": 8.5,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Pull",
+      "exercises": [
+        {
+          "name": "Lat Pulldown",
+          "sets": [
+            {
+              "weight_kg": 55.0,
+              "reps": 10,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 55.0,
+              "reps": 9,
+              "rpe": 8.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 50.0,
+              "reps": 11,
+              "rpe": 8.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Pull",
+      "exercises": [
+        {
+          "name": "Deadlift",
+          "sets": [
+            {
+              "weight_kg": 160.0,
+              "reps": 2,
+              "rpe": 9.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Push",
+      "exercises": [
+        {
+          "name": "Overhead Press",
+          "sets": [
+            {
+              "weight_kg": 42.5,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 37.5,
+              "reps": 7,
+              "rpe": 8.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 37.5,
+              "reps": 6,
+              "rpe": 8.5,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Push",
+      "exercises": [
+        {
+          "name": "Incline Dumbbell Press",
+          "sets": [
+            {
+              "weight_kg": 32.0,
+              "reps": 9,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 32.0,
+              "reps": 8,
+              "rpe": 8.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 30.0,
+              "reps": 10,
+              "rpe": 8.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Push",
+      "exercises": [
+        {
+          "name": "Barbell Bench Press",
+          "sets": [
+            {
+              "weight_kg": 70.0,
+              "reps": 4,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 62.5,
+              "reps": 8,
+              "rpe": 8.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Pull",
+      "exercises": [
+        {
+          "name": "Lat Pulldown",
+          "sets": [
+            {
+              "weight_kg": 57.5,
+              "reps": 10,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 57.5,
+              "reps": 9,
+              "rpe": 8.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 52.5,
+              "reps": 11,
+              "rpe": 8.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Pull",
+      "exercises": [
+        {
+          "name": "Deadlift",
+          "sets": [
+            {
+              "weight_kg": 160.0,
+              "reps": 2,
+              "rpe": 9.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Push",
+      "exercises": [
+        {
+          "name": "Incline Dumbbell Press",
+          "sets": [
+            {
+              "weight_kg": 33.0,
+              "reps": 9,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 33.0,
+              "reps": 8,
+              "rpe": 8.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 31.0,
+              "reps": 10,
+              "rpe": 8.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Legs",
+      "exercises": [
+        {
+          "name": "Barbell Squat",
+          "sets": [
+            {
+              "weight_kg": 117.5,
+              "reps": 5,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 117.5,
+              "reps": 5,
+              "rpe": 8.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 107.5,
+              "reps": 6,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 107.5,
+              "reps": 6,
+              "rpe": 8.5,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Pull",
+      "exercises": [
+        {
+          "name": "Deadlift",
+          "sets": [
+            {
+              "weight_kg": 160.0,
+              "reps": 2,
+              "rpe": 9.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 140.0,
+              "reps": 5,
+              "rpe": 9.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Push",
+      "exercises": [
+        {
+          "name": "Incline Dumbbell Press",
+          "sets": [
+            {
+              "weight_kg": 33.0,
+              "reps": 9,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 33.0,
+              "reps": 8,
+              "rpe": 8.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 31.0,
+              "reps": 10,
+              "rpe": 8.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Pull",
+      "exercises": [
+        {
+          "name": "Lat Pulldown",
+          "sets": [
+            {
+              "weight_kg": 57.5,
+              "reps": 10,
+              "rpe": 8.0,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 57.5,
+              "reps": 9,
+              "rpe": 8.5,
+              "type": "normal"
+            },
+            {
+              "weight_kg": 52.5,
+              "reps": 11,
+              "rpe": 8.0,
+              "type": "normal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

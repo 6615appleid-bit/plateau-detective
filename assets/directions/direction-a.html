@@ -1,0 +1,76 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1600px;height:1000px;background:#fff;color:#111;font-family:"Noto Sans","Helvetica Neue",Arial,sans-serif;overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center;padding:28px 56px;border-bottom:3px solid #111;font-size:13px;font-weight:700;letter-spacing:.02em;text-transform:none}
+.top .r{color:#707072;font-weight:500;letter-spacing:.01em}
+.grid{display:grid;grid-template-columns:1.15fr .85fr;gap:0;height:calc(1000px - 71px - 108px)}
+.left{padding:52px 56px 0 56px;border-right:1px solid #e5e5e5}
+.kicker{font-size:14px;font-weight:700;letter-spacing:.02em;text-transform:none;color:#d30005;margin-bottom:14px}
+h1{font-family:"Noto Sans Display","Noto Sans",sans-serif;font-size:132px;line-height:.88;font-weight:900;letter-spacing:-.02em;text-transform:none}
+h1 .thin{display:block;font-weight:300;color:#111}
+.verdict{margin-top:26px;display:flex;align-items:center;gap:18px}
+.stamp{border:3px solid #d30005;color:#d30005;font-weight:900;letter-spacing:.02em;text-transform:none;font-size:20px;padding:8px 16px;transform:rotate(-2deg)}
+.verdict p{font-size:17px;line-height:1.45;color:#39393b;max-width:430px}
+.chart{margin-top:44px}
+.chart .lab{display:flex;justify-content:space-between;font-size:12px;font-weight:700;letter-spacing:.02em;text-transform:none;color:#707072;margin-bottom:8px}
+.right{padding:52px 56px 0 48px;background:#f5f5f5}
+.bignum{font-family:"Noto Sans Display",sans-serif;font-size:190px;font-weight:900;line-height:.9;letter-spacing:-.04em}
+.bignum small{font-size:44px;font-weight:500;letter-spacing:0}
+.delta{font-size:20px;font-weight:700;color:#d30005;margin:10px 0 4px}
+.sub{font-size:15px;color:#707072;line-height:1.5}
+.stats{display:grid;grid-template-columns:1fr 1fr 1fr;border-top:3px solid #111;margin-top:34px}
+.stats div{padding:18px 0 0}
+.stats b{display:block;font-family:"Noto Sans Display";font-size:44px;font-weight:800;line-height:1}
+.stats span{font-size:11px;font-weight:700;letter-spacing:.02em;text-transform:none;color:#707072}
+.cause{margin-top:44px;border-top:1px solid #cacacb;padding-top:22px}
+.cause h3{font-size:12px;letter-spacing:.02em;text-transform:none;color:#707072;margin-bottom:10px}
+.cause .t{font-size:27px;font-weight:800;line-height:1.15;text-transform:none}
+.cause p{margin-top:10px;font-size:15.5px;line-height:1.55;color:#39393b}
+.bottom{position:absolute;left:0;right:0;bottom:0;background:#111;color:#fff;display:flex;align-items:center;gap:44px;padding:30px 56px}
+.bottom .lab{font-size:12px;font-weight:700;letter-spacing:.02em;text-transform:none;color:#9e9ea0;white-space:nowrap}
+.bottom .big{font-family:"Noto Sans Display";font-size:40px;font-weight:800;text-transform:none;letter-spacing:-.01em;white-space:nowrap}
+.bottom .big em{font-style:normal;color:#ff4d4d}
+.bottom p{font-size:15px;line-height:1.5;color:#cacacb}
+</style></head><body>
+<div class="top"><div>Plateau Detective</div><div class="r">Lift analysis · Demo data · 8 sessions, 7 weeks</div></div>
+<div class="grid">
+ <div class="left">
+  <h1>Bench<span class="thin">Press</span></h1>
+  <div class="verdict"><div class="stamp">Plateau</div><p>Eight sessions. Seven weeks. The bar has not moved — and the log shows why.</p></div>
+  <div class="chart">
+   <div class="lab"><span>Estimated 1RM (kg)</span><span>Oct 19 – Dec 7</span></div>
+   <svg width="820" height="270" viewBox="0 0 820 270">
+    <g stroke="#e5e5e5" stroke-width="1"><line x1="0" y1="30" x2="820" y2="30"/><line x1="0" y1="128" x2="820" y2="128"/><line x1="0" y1="218" x2="820" y2="218"/></g>
+    <text x="0" y="20" font-size="13" fill="#9e9ea0" font-weight="700">82</text>
+    <text x="0" y="240" font-size="13" fill="#9e9ea0" font-weight="700">79</text>
+    <polyline points="60,52 165,52 270,205 375,52 480,205 585,52 690,52 795,205" fill="none" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <g fill="#111"><circle cx="60" cy="52" r="7"/><circle cx="270" cy="205" r="7"/><circle cx="480" cy="205" r="7"/><circle cx="690" cy="52" r="7"/></g>
+    <circle cx="795" cy="205" r="11" fill="#d30005"/>
+    <text x="60" y="258" font-size="13" fill="#707072" font-weight="700" text-anchor="middle">Oct 19</text>
+    <text x="430" y="258" font-size="13" fill="#707072" font-weight="700" text-anchor="middle">Nov 16</text>
+    <text x="788" y="258" font-size="13" fill="#707072" font-weight="700" text-anchor="middle">Dec 7</text>
+   </svg>
+  </div>
+ </div>
+ <div class="right">
+  <div class="bignum">80.5<small> kg</small></div>
+  <div class="delta">−1.5% in 7 weeks</div>
+  <div class="sub">Recent estimated one-rep max.<br>Best session: 81.7 kg. It keeps coming back to the same number.</div>
+  <div class="stats">
+   <div><b>1.0</b><span>Sessions / week</span></div>
+   <div><b>2</b><span>Work sets / week</span></div>
+   <div><b>70</b><span>Top set (kg)</span></div>
+  </div>
+  <div class="cause">
+   <h3>Most likely cause — medium confidence</h3>
+   <div class="t">Not enough weekly volume</div>
+   <p>Two hard sets a week is below the dose that forces adaptation — under ~6 sets/week, a stalled lift usually stays stalled.</p>
+  </div>
+ </div>
+</div>
+<div class="bottom">
+ <div class="lab">Next<br>session</div>
+ <div class="big">Add sets, <em>not weight</em></div>
+ <p>70 kg × 4 top set, then 62.5 kg × 8 × 3 back-off sets — four work sets instead of two. Hold the top weight for two weeks.</p>
+</div>
+</body></html>

@@ -1,0 +1,70 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1600px;height:1000px;background:#fbfbf9;color:#1d1d1f;font-family:"Noto Sans","Helvetica Neue",Arial,sans-serif;overflow:hidden}
+.top{display:flex;justify-content:space-between;padding:34px 64px;font-size:14px;color:#86868b}
+.top b{color:#1d1d1f;font-weight:600}
+.wrap{width:1060px;margin:8px auto 0;text-align:center}
+.eyebrow{font-size:14px;letter-spacing:.02em;text-transform:none;color:#86868b;margin-bottom:18px}
+h1{font-family:"Noto Serif",Georgia,serif;font-weight:300;font-size:64px;line-height:1.12;letter-spacing:-.01em}
+h1 em{font-style:italic;color:#24344e}
+.lead{margin:20px auto 0;width:640px;font-size:20px;line-height:1.6;color:#6e6e73;font-weight:300}
+.focus{margin-top:34px;display:flex;align-items:flex-end;justify-content:center;gap:64px}
+.num{text-align:right}
+.num .v{font-family:"Noto Sans Display",sans-serif;font-size:128px;font-weight:200;line-height:.95;letter-spacing:-.03em}
+.num .v small{font-size:34px;font-weight:300;color:#86868b;letter-spacing:0}
+.num .l{margin-top:12px;font-size:13px;letter-spacing:.02em;text-transform:none;color:#86868b}
+.divider{width:1px;height:148px;background:#d9d9de;margin-bottom:8px}
+.facts{text-align:left;padding-bottom:14px}
+.facts div{display:flex;justify-content:space-between;gap:56px;padding:11px 0;border-bottom:1px solid #e8e8ec;font-size:16px}
+.facts div:last-child{border-bottom:none}
+.facts span{color:#86868b}
+.facts b{font-weight:600;font-variant-numeric:tabular-nums}
+.facts b.neg{color:#b3261e}
+.chart{margin:28px auto 0;width:880px}
+.chart .lab{display:flex;justify-content:space-between;font-size:12.5px;letter-spacing:.02em;text-transform:none;color:#a1a1a6;margin-bottom:6px}
+.bottom{margin:26px auto 0;width:880px;display:grid;grid-template-columns:1fr 1fr;gap:72px;text-align:left}
+.bottom h3{font-size:12.5px;letter-spacing:.02em;text-transform:none;color:#a1a1a6;font-weight:600;margin-bottom:14px}
+.bottom .t{font-family:"Noto Serif",serif;font-size:27px;font-weight:400;line-height:1.3;margin-bottom:10px}
+.bottom p{font-size:16px;line-height:1.65;color:#6e6e73;font-weight:300}
+.bottom p b{color:#1d1d1f;font-weight:600}
+</style></head><body>
+<div class="top"><div><b>Plateau Detective</b></div><div>Bench Press · Demo data</div></div>
+<div class="wrap">
+ <div class="eyebrow">Barbell bench press · Plateau</div>
+ <h1>Your bench has<br>stopped <em>moving.</em></h1>
+ <p class="lead">Eight sessions over seven weeks, and the estimated max keeps returning to the same place. The reason is in the log.</p>
+ <div class="focus">
+  <div class="num"><div class="v">80.5<small> kg</small></div><div class="l">Estimated 1RM, recent</div></div>
+  <div class="divider"></div>
+  <div class="facts">
+   <div><span>Change, 7 weeks</span><b class="neg">−1.5%</b></div>
+   <div><span>Best session</span><b>81.7 kg</b></div>
+   <div><span>Frequency</span><b>1.0 / week</b></div>
+   <div><span>Work sets</span><b>2 / week</b></div>
+  </div>
+ </div>
+ <div class="chart">
+  <div class="lab"><span>Estimated 1RM</span><span>Oct 19 — Dec 7</span></div>
+  <svg width="880" height="150" viewBox="0 0 880 150">
+   <line x1="0" y1="149" x2="880" y2="149" stroke="#e8e8ec"/>
+   <polyline points="30,28 147,28 264,112 381,28 498,112 615,28 732,28 849,112" fill="none" stroke="#24344e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+   <circle cx="30" cy="28" r="4" fill="#24344e"/>
+   <circle cx="849" cy="112" r="5" fill="#fbfbf9" stroke="#24344e" stroke-width="2"/>
+   <text x="30" y="14" font-size="13" fill="#86868b" text-anchor="middle">81.7</text>
+   <text x="849" y="136" font-size="13" fill="#86868b" text-anchor="middle">79.3</text>
+  </svg>
+ </div>
+ <div class="bottom">
+  <div>
+   <h3>Why — medium confidence</h3>
+   <div class="t">Too little weekly volume.</div>
+   <p>Two hard sets a week is below the dose that forces adaptation. Under roughly six sets a week, a stalled lift tends to stay stalled.</p>
+  </div>
+  <div>
+   <h3>Next session</h3>
+   <div class="t">Add sets before weight.</div>
+   <p><b>70 kg × 4</b>, then <b>62.5 kg × 8 × 3</b> back-off sets. Four work sets instead of two — hold the top weight steady for two weeks.</p>
+  </div>
+ </div>
+</div>
+</body></html>

@@ -1,0 +1,25 @@
+# Render Blueprint for Plateau Detective.
+# Zero-dependency Python (stdlib only): no build step, no packages.
+# The client secret is NEVER in this file: `sync: false` means Render
+# prompts for the value in the dashboard and stores it as a secret
+# environment variable. See docs/DEPLOY.md.
+services:
+  - type: web
+    name: plateau-detective
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: python3 -m py_compile src/app.py src/adapter.py src/analysis.py src/build_demo.py
+    startCommand: python3 src/app.py
+    healthCheckPath: /healthz
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"
+      - key: HEVY_CLIENT_ID
+        value: b0c5b5359104eb47893bb3dbb840567f
+      - key: HEVY_CLIENT_SECRET
+        sync: false # paste in Render dashboard only; never commit
+      - key: HEVY_REDIRECT_URI
+        sync: false # https://<your-service>.onrender.com/auth/callback
+      - key: COOKIE_SECURE
+        value: "1"
