@@ -358,3 +358,18 @@ grep 硬编码 secret/token 模式   # NO_HARDCODED_SECRETS
 - 验证：test_analysis/test_adapter/test_pages 全过，py_compile
   全过，index.html 与 build_demo.py 旧淡灰色值 grep 零命中。
   DESIGN.md tokens 与说明同步更新。未对外发布。
+
+## v10 开赛日复核（2026-12-16）
+
+- 官方规则页与开发者站复读：截止/类别/评审/10 账号上限均无变化；
+  开发者站 intake 现明确要求 live link + repo + 三张截图，
+  repo 与截图已齐，live link 待 Vercel 部署（Mill 2026-12-15
+  暂停手机验证，未重试）。
+- Hevy 真实接口 structure-only 复查：HTTP 200，mill0910 仍
+  0 条训练，内层字段映射仍未被真实数据验证。
+- 验证：test_analysis/test_adapter/test_pages 全过；
+  test_session 在装有 cryptography 的 venv 中全过（系统 python
+  缺该依赖，requirements.txt 已声明）；py_compile 全过；
+  本地冒烟 /、/?demo=1、/privacy、/healthz 均 200。
+- docs/SUBMISSION_CHECKLIST.md 同步现状（Render→Vercel、
+  repo 已完成、部署暂停标注），RULES_AND_DATES.md 追加复核。

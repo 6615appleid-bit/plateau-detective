@@ -1,4 +1,4 @@
-# Hevy Labs rules & dates — verified 2026-12-13
+# Hevy Labs rules & dates — verified 2026-12-13, rechecked 2026-12-16 (opening day)
 
 ## Deadline clarification (the two dates)
 
@@ -67,3 +67,20 @@ TODO(verify with a real account): full workout response schema and
 pageSize limits are not on the authentication page; field mapping in
 `src/adapter.py` is defensive and must be confirmed against Mill's own
 account before submission.
+
+## Recheck 2026-12-16 (opening day)
+
+- Official rules page unchanged in substance: opens 16 Dec 2026,
+  deadline 23:59 PST 16 Jan 2027 (= 2027-01-17 15:59 Beijing),
+  Best Insight €1,000, Community Choice counted 23:59 PST
+  19 Jan 2027, winners 20 Jan 2027, max combined €5,000,
+  up to 10 connected accounts before integration review,
+  judges test with their own accounts, no secrets in submission.
+- Developer portal Labs page now states the intake explicitly:
+  "a live link or install the judges can use, a repo and three
+  screenshots". Repo and three screenshots are ready; the live
+  link is the remaining gap (Vercel deploy paused at phone
+  verification per Mill, 2026-12-15).
+- Connected account mill0910 still has 0 workouts (structure-only
+  read, HTTP 200, 2026-12-16), so inner field mapping remains
+  defensively implemented and unverified against real data.
